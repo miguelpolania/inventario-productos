@@ -1,0 +1,62 @@
+<!DOCTYPE html>
+<html lang="es">
+<head>
+    <meta charset="UTF-8">
+    <title>Inventario de Productos</title>
+    <link rel="stylesheet" href="css/styles.css">
+</head>
+<body>
+
+    <h1>Inventario de Productos</h1>
+
+    <!-- Formulario de registro -->
+    <section>
+        <h2>Registrar producto</h2>
+
+        <input type="text" id="nombre" placeholder="Nombre del producto">
+        <input type="text" id="categoria" placeholder="Categoria">
+        <input type="number" id="precio" placeholder="Precio">
+        <input type="number" id="stock" placeholder="Stock">
+
+        <button id="btnAgregar">Agregar producto</button>
+    </section>
+    <section>
+        <h2>Buscar y filtrar</h2>
+
+        <input type="text" id="buscador" placeholder="Buscar por nombre">
+        <button id="btnStockBajo">Ver stock bajo</button>
+        <button id="btnDisponibles">Ver disponibles</button>
+        <button id="btnMostrarTodos">Mostrar todos</button>
+        <button id="btnOrdenar">Ordenar por precio</button>
+    </section>
+    <!-- Tabla de productos -->
+    <section>
+        <h2>Listado de productos</h2>
+
+        <table id="tablaProductos" border="1">
+            <thead>
+                <tr>
+                    <th>ID</th>
+                    <th>Nombre</th>
+                    <th>Categoria</th>
+                    <th>Precio</th>
+                    <th>Stock</th>
+                </tr>
+            </thead>
+            <tbody>
+                <!-- Aqui se van a insertar las filas con JavaScript -->
+            </tbody>
+        </table>
+    </section>
+
+           <!-- Estadisticas -->
+           <section>
+            <h2>Estadisticas</h2>
+            <p id="valorTotal"></p>
+            <button id="btnJSON">Ver conversion a JSON</button>
+        </section>
+
+    <script src="js/app.js"></script>
+
+</body>
+</html>
