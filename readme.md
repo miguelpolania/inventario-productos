@@ -47,6 +47,12 @@ inventario-productos/
 - `sort()` para ordenar por precio.
 - `reduce()` para calcular el valor total del inventario.
 
+## Control de versiones
+
+Este proyecto usa Git para el control de versiones. El repositorio incluye un 
+archivo `.gitignore` y un historial de commits describiendo cada avance del 
+proyecto.
+
 ## Autor
 
 MIGUEL ANGEL POLANIA - SENA
